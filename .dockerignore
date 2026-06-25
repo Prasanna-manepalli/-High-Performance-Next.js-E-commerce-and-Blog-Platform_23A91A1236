@@ -1,0 +1,9 @@
+node_modules
+.next
+dist
+out
+npm-debug.log
+yarn-error.log
+coverage
+.env.local
+.DS_Store
